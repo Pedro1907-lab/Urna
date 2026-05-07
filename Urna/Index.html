@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urna On-Line</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="Urnascript.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <h1>Urna On-Line</h1>
+        <p class="subtitulo">Vote no seu candidato favorito!</p>
+        <div id ="divtabela">
+            <table id="tblsimulacao" border="1">
+                <thead>
+                    <tr>
+                        <td>Candidato</td>
+                        <td>Número</td>
+                    </tr>
+                </thead>
+                <tr>
+                    <td>0</td>
+                    <td>Branco</td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td>Fulano</td>
+                </tr>
+                <tr>
+                    <td>22</td>
+                    <td>Beltrano</td>
+                </tr>
+                <tr>
+                    <td>99</td>
+                    <td>Nulo</td>
+                </tr> 
+                <tbody></tbody>       
+            </table>
+        </div>
+        <hr>
+        <div id ="divvoto">
+            <label for="txtvoto">Digite o número do candidato:</label>
+            <input type="number" id="txtvoto"><br>
+            <button id="btnconfirmar">Confirmar</button>
+            <button id="btnresultado">Exibir Resultado</button>
+            <br>
+        </div>
+        <hr>
+        <div id="divresultado"></div>
+    </main>
+</body>
+</html>
